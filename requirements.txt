@@ -1,0 +1,21 @@
+# AI in Software Engineering - Assignment Dependencies
+
+# Data Science & Machine Learning
+pandas==2.1.4
+numpy==1.26.3
+scikit-learn==1.4.0
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# Jupyter Notebook
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.28.0
+
+# Web Automation & Testing
+selenium==4.16.0
+webdriver-manager==4.0.1
+
+# Utilities
+openpyxl==3.1.2
+requests==2.31.0
